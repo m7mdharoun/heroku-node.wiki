@@ -1,0 +1,1 @@
+[Hacker](javascript:Alert(1);//)
